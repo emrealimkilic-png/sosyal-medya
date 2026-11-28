@@ -12,7 +12,7 @@ Bu depo, Av. Emre Alim Kılıç'ın sosyal medya içeriklerini barındırır. Bu
 ## Takvim (Europe/Istanbul, +03:00)
 - **Reels videoları** (`kind: "reel"`): Pazartesi, Çarşamba, Cuma **19:00**
 - **Yargıtay karar gönderileri** (`kind: "karar"`): Salı, Perşembe, Cumartesi **12:00**
-- **Özel gün postları** (`kind: "ozel"`): ilgili gün **09:30**, YALNIZCA Instagram
+- **Özel gün postları** (`kind: "ozel"`): ilgili gün **09:30**, Instagram + TikTok + YouTube
 - **Özel gün hikâyeleri** (`kind: "hikaye"`): ilgili gün 10:00 (kandiller 20:30), YALNIZCA Instagram
 
 Tüm sıra ve tarihler `plan.json` içindedir (alan `due`, sıra `sira`). Tarih değiştirmeyin, olduğu gibi kullanın.
@@ -30,7 +30,7 @@ Taban adres: `https://raw.githubusercontent.com/emrealimkilic-png/sosyal-medya/m
 | Instagram | metin `ig`; video asset; `metadata.instagram = {type:"reel", shouldShareToFeed:true}` | metin `ig`; `files` görselleri (altText = `alt`); `{type:"post", shouldShareToFeed:true}` |
 | TikTok | metin `tt`; video asset | metin `tt`; `files` görselleri |
 | YouTube | metin `yt`; video asset; `metadata.youtube = {type:"short", title: yt_title, categoryId:"27"}` | metin `yt`; `video` (s/…mp4); aynı youtube metadata |
-| Özel gün postu (`ozel`) | Instagram: metin `ig`; `files` görseli (altText = `alt`); `{type:"post", shouldShareToFeed:true}`. TikTok ve YouTube'a GÖNDERİLMEZ. |
+| Özel gün postu (`ozel`) | Instagram: metin `ig`; `files` görseli (altText = `alt`); `{type:"post", shouldShareToFeed:true}`. TikTok: metin `tt`; `files` görseli. YouTube: metin `yt`; `video` (o/s_…mp4); `{type:"short", title: yt_title, categoryId:"27"}`. |
 | Hikâye (`hikaye`) | Instagram: metin boş; `files` görseli (1080×1920); `{type:"story", shouldShareToFeed:false}`. TikTok ve YouTube'a GÖNDERİLMEZ. |
 
 Hepsi `schedulingType: "automatic"`, `mode: "customScheduled"`, `dueAt: due`.
@@ -38,7 +38,7 @@ Hepsi `schedulingType: "automatic"`, `mode: "customScheduled"`, `dueAt: due`.
 ## Adımlar (görev pazartesi ve perşembe çalışır)
 1. `list_posts` (status scheduled) ile her kanalda kaç zamanlanmış gönderi olduğunu ve en son `dueAt` tarihini bulun.
 2. `plan.json` içinde `due` şu andan sonra olan ve henüz Buffer'da bulunmayan gönderileri `sira` sırasıyla alın.
-3. Her kanalı ayrı değerlendirin: o kanala ait sıradaki gönderileri (`reel`/`karar` → 3 kanal; `ozel`/`hikaye` → sadece Instagram) `sira` sırasıyla, kanalın zamanlanmış sayısı 10'a ulaşana kadar ekleyin. Bir kanalda yer kalmadıysa o kanalı atlayın, diğerlerine devam edin.
+3. Her kanalı ayrı değerlendirin: o kanala ait sıradaki gönderileri (`reel`/`karar`/`ozel` → 3 kanal; `hikaye` → sadece Instagram) `sira` sırasıyla, kanalın zamanlanmış sayısı 10'a ulaşana kadar ekleyin. Bir kanalda yer kalmadıysa o kanalı atlayın, diğerlerine devam edin.
 4. Hata olursa (ör. video işlenemedi) diğerlerine devam edin, sonunda özet bildirin.
 
 ## İçerik ilkeleri
