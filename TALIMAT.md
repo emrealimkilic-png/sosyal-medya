@@ -30,7 +30,6 @@ Taban adres: `https://raw.githubusercontent.com/emrealimkilic-png/sosyal-medya/m
 | Instagram | metin `ig`; video asset; `metadata.instagram = {type:"reel", shouldShareToFeed:true}` | metin `ig`; `files` görselleri (altText = `alt`); `{type:"post", shouldShareToFeed:true}` |
 | TikTok | metin `tt`; video asset | metin `tt`; `files` görselleri |
 | YouTube | metin `yt`; video asset; `metadata.youtube = {type:"short", title: yt_title, categoryId:"27"}` | metin `yt`; `video` (s/…mp4); aynı youtube metadata |
-
 | Özel gün postu (`ozel`) | Instagram: metin `ig`; `files` görseli (altText = `alt`); `{type:"post", shouldShareToFeed:true}`. TikTok ve YouTube'a GÖNDERİLMEZ. |
 | Hikâye (`hikaye`) | Instagram: metin boş; `files` görseli (1080×1920); `{type:"story", shouldShareToFeed:false}`. TikTok ve YouTube'a GÖNDERİLMEZ. |
 
