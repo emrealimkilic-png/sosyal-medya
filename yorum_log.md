@@ -5,3 +5,6 @@ karar.senin2026, piekattentioncom, ai_satirarasi, hobibahcem_yt, aidiziler4, ber
 
 ## 2026-12-04 yorum turu (20)
 bizimevanimasyon, alterlerr, bocekwood, karanlikahkaha, animasyonhane_studio, n.beyzademir, ai.filmler, baskasakarya, ippekbayram, kirmizicizmelii, turkiyetimestr, evdebeliz, psk.dan.haticeidiz, m.barutcu.tr, furkanaltuksb, suralog_, beyzoseblog, av.mcelikcioglu, hukuklu, memurhukukmevzuat
+
+## 2026-12-07 yorum turu (20)
+urfakarikaturleri, ai.hikayevakti, turkiyeburadacom, bpthaber, osido0, mannheim_bedriusta, alicannediyor, hikayelericiziyorum, 1dakkadaben, psikolojikitabi, fotograf.kosku, oadambendegilim, koy.piyasasi, aknova_gayrimenkul_emlak, spotlighturkey, kendimeozge, trafik_cezasi, motive1girisimci, avukatgizemgonce, harbiyehukuk
