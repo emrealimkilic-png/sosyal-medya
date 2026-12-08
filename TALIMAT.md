@@ -10,10 +10,11 @@ Bu depo, Av. Emre Alim Kılıç'ın sosyal medya içeriklerini barındırır. Bu
 | YouTube | 6b0b112f8541f09ecbd64135 |
 
 ## Takvim (Europe/Istanbul, +03:00)
-- **Reels videoları** (`kind: "reel"`): Pazartesi, Çarşamba, Cuma **19:00**
-- **Yargıtay karar gönderileri** (`kind: "karar"`): Salı, Perşembe, Cumartesi **12:00**
+- **Yoğun dönem (8–18 Aralık 2026):** 8 Aralık 19:00 reel; 9–11 Aralık ve 14–18 Aralık hafta içi her gün **reel 12:00**, **Yargıtay kararı 15:00**. Hafta sonu (12–13 Aralık) reel/karar yok.
+- **19 Aralık 2026'dan itibaren:** Reels (`kind: "reel"`) Pazartesi, Çarşamba, Cuma **12:00**; Yargıtay karar gönderileri (`kind: "karar"`) Salı, Perşembe, Cumartesi **12:00**.
 - **Özel gün postları** (`kind: "ozel"`): ilgili gün **09:30**, Instagram + TikTok + YouTube
 - **Özel gün hikâyeleri** (`kind: "hikaye"`): ilgili gün 10:00 (kandiller 20:30), YALNIZCA Instagram
+- Reels sırası numaraya göre değil, karışık. `plan.json`'daki sırayı kullanın.
 
 Tüm sıra ve tarihler `plan.json` içindedir (alan `due`, sıra `sira`). Tarih değiştirmeyin, olduğu gibi kullanın.
 
@@ -44,4 +45,4 @@ Hepsi `schedulingType: "automatic"`, `mode: "customScheduled"`, `dueAt: due`.
 ## İçerik ilkeleri
 Telefon numarası yok (reklam yasağı), "bizi arayın" türü çağrı yok; metinler bilgilendirme amaçlıdır ve "genel bilgilendirme amaçlıdır" uyarısını içerir. Metinleri değiştirmeyin.
 
-Not: Reels 2 ve 65 klasörde video olmadığı için plana alınmadı.
+Not: Reels 2 ve 65 klasörde video olmadığı için plana alınmadı. Reels 6, 12, 24, 26, 34, 42, 46, 47, 61 8 Aralık 2026'da plandan çıkarıldı. Reels 5, 10, 13, 23, 39, 54, 57, 68, 72, 73, 76'nın son 4 saniyesi kırpıldı.
