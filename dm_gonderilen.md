@@ -25,7 +25,7 @@ Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kart
 - 14/20 kendimeozge https://www.instagram.com/p/DgiFFJPCauV/ + yorum mesajı
 - 15/20 trafik_cezasi https://www.instagram.com/p/DgkW-xnsEsp/ + yorum mesajı
 
-## 2026-12-08 sabah
+## 2026-12-08 sabah (geri alındı)
 Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kartı olarak gösteriyor ("N/10" yazısı görünmeyebilir). Bulurken kartın üstündeki hesap adına ve hemen ardından gelen yorum balonuna bak.
 - 1/10 serapfidan._ https://www.instagram.com/p/Dgo_LHfIrJM/ + yorum mesajı
 - 2/10 ikiyoldizi https://www.instagram.com/p/Dgp6hpgIP9B/ + yorum mesajı
@@ -37,3 +37,16 @@ Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kart
 - 8/10 anadolunine https://www.instagram.com/p/DgmKRxojVO5/ + yorum mesajı
 - 9/10 avnecmisefavural https://www.instagram.com/p/Dgp5ACixqep/ + yorum mesajı
 - 10/10 av_esatozel https://www.instagram.com/p/Dgmi7tbsGnb/ + yorum mesajı
+
+## 2026-12-08 akşam
+Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kartı olarak gösteriyor ("N/10" yazısı görünmeyebilir). Bulurken kartın üstündeki hesap adına ve hemen ardından gelen yorum balonuna bak.
+- 1/10 b.arslann81 https://www.instagram.com/p/DgnWGiCsqMz/ + yorum mesajı
+- 2/10 cenkercaltekin https://www.instagram.com/p/DgneJBwo5ua/ + yorum mesajı
+- 3/10 burakkuunsal https://www.instagram.com/p/Dgny9uLiaZC/ + yorum mesajı
+- 4/10 otstudio1 https://www.instagram.com/p/DgkwxEtpDgn/ + yorum mesajı
+- 5/10 mg24story https://www.instagram.com/p/Dgm3jvLxu4r/ + yorum mesajı
+- 6/10 cubukadam.anlatiyor https://www.instagram.com/p/DgmW0kLMHy4/ + yorum mesajı
+- 7/10 edfootball.official https://www.instagram.com/p/Dgm6X1vNbhL/ + yorum mesajı
+- 8/10 psikologbilalkusoglu https://www.instagram.com/p/Dgp27bniPrM/ + yorum mesajı
+- 9/10 aylin__gezdir https://www.instagram.com/p/DgpykZ1RzF7/ + yorum mesajı
+- 10/10 kocaelihalkgazetesi https://www.instagram.com/p/DgpfwaZCusB/ + yorum mesajı

@@ -11,3 +11,6 @@ urfakarikaturleri, ai.hikayevakti, turkiyeburadacom, bpthaber, osido0, mannheim_
 
 ## 2026-12-08 sabah
 serapfidan._, ikiyoldizi, gelinduydu, gezyolog208, emrevalez, haritafy, rezanyusuf_, anadolunine, avnecmisefavural, av_esatozel
+
+## 2026-12-08 akşam
+b.arslann81, cenkercaltekin, burakkuunsal, otstudio1, mg24story, cubukadam.anlatiyor, edfootball.official, psikologbilalkusoglu, aylin__gezdir, kocaelihalkgazetesi
