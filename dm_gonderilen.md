@@ -2,7 +2,7 @@
 
 Bir sonraki çalıştırma, bu dosyadaki son tarih başlığı altındaki mesajları emrealimkilic sohbetinde bulup "Gönderimi geri al" ile kaldırır, sonra bu bölümü "(geri alındı)" diye işaretler.
 
-## 2026-12-07 (40 mesaj, her gönderi için link + yorum; sohbette sıra: 16-20, ardından 1-15)
+## 2026-12-07 (40 mesaj, her gönderi için link + yorum; sohbette sıra: 16-20, ardından 1-15) (geri alındı)
 Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kartı olarak gösteriyor ("N/20" yazısı görünmüyor). Bulurken kartın üstündeki hesap adına ve hemen ardından gelen yorum balonuna bak.
 - 16/20 mannheim_bedriusta https://www.instagram.com/p/DgkUOulObt4/ + yorum mesajı
 - 17/20 alicannediyor https://www.instagram.com/p/DghzqguhL7z/ + yorum mesajı
@@ -24,3 +24,16 @@ Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kart
 - 13/20 spotlighturkey https://www.instagram.com/p/DgkXqRPl-6J/ + yorum mesajı
 - 14/20 kendimeozge https://www.instagram.com/p/DgiFFJPCauV/ + yorum mesajı
 - 15/20 trafik_cezasi https://www.instagram.com/p/DgkW-xnsEsp/ + yorum mesajı
+
+## 2026-12-08 sabah
+Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kartı olarak gösteriyor ("N/10" yazısı görünmeyebilir). Bulurken kartın üstündeki hesap adına ve hemen ardından gelen yorum balonuna bak.
+- 1/10 serapfidan._ https://www.instagram.com/p/Dgo_LHfIrJM/ + yorum mesajı
+- 2/10 ikiyoldizi https://www.instagram.com/p/Dgp6hpgIP9B/ + yorum mesajı
+- 3/10 gelinduydu https://www.instagram.com/p/DgpfXokzWme/ + yorum mesajı
+- 4/10 gezyolog208 https://www.instagram.com/p/DgpW-Erto8c/ + yorum mesajı
+- 5/10 emrevalez https://www.instagram.com/p/DgpMfnMxkEE/ + yorum mesajı
+- 6/10 haritafy https://www.instagram.com/p/DgnM_mno2os/ + yorum mesajı
+- 7/10 rezanyusuf_ https://www.instagram.com/p/Dgmu7DTM8oA/ + yorum mesajı
+- 8/10 anadolunine https://www.instagram.com/p/DgmKRxojVO5/ + yorum mesajı
+- 9/10 avnecmisefavural https://www.instagram.com/p/Dgp5ACixqep/ + yorum mesajı
+- 10/10 av_esatozel https://www.instagram.com/p/Dgmi7tbsGnb/ + yorum mesajı

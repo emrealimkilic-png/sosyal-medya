@@ -8,3 +8,6 @@ bizimevanimasyon, alterlerr, bocekwood, karanlikahkaha, animasyonhane_studio, n.
 
 ## 2026-12-07 yorum turu (20)
 urfakarikaturleri, ai.hikayevakti, turkiyeburadacom, bpthaber, osido0, mannheim_bedriusta, alicannediyor, hikayelericiziyorum, 1dakkadaben, psikolojikitabi, fotograf.kosku, oadambendegilim, koy.piyasasi, aknova_gayrimenkul_emlak, spotlighturkey, kendimeozge, trafik_cezasi, motive1girisimci, avukatgizemgonce, harbiyehukuk
+
+## 2026-12-08 sabah
+serapfidan._, ikiyoldizi, gelinduydu, gezyolog208, emrevalez, haritafy, rezanyusuf_, anadolunine, avnecmisefavural, av_esatozel
