@@ -45,4 +45,4 @@ Hepsi `schedulingType: "automatic"`, `mode: "customScheduled"`, `dueAt: due`.
 ## İçerik ilkeleri
 Telefon numarası yok (reklam yasağı), "bizi arayın" türü çağrı yok; metinler bilgilendirme amaçlıdır ve "genel bilgilendirme amaçlıdır" uyarısını içerir. Metinleri değiştirmeyin.
 
-Not: Reels 2 ve 65 klasörde video olmadığı için plana alınmadı. Reels 6, 12, 24, 26, 34, 42, 46, 47, 61 8 Aralık 2026'da plandan çıkarıldı. Reels 5, 10, 13, 23, 39, 54, 57, 68, 72, 73, 76'nın son 4 saniyesi kırpıldı.
+Not: Reels 2 ve 65 klasörde video olmadığı için plana alınmadı. Reels 6, 12, 24, 26, 34, 42, 46, 47, 61 ve 70 8 Aralık 2026'da plandan çıkarıldı. Reels 5, 10, 13, 23, 39, 54, 57, 68, 72, 73, 76'nın son 4 saniyesi kırpıldı.
