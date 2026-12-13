@@ -14,3 +14,6 @@ serapfidan._, ikiyoldizi, gelinduydu, gezyolog208, emrevalez, haritafy, rezanyus
 
 ## 2026-12-08 akşam
 b.arslann81, cenkercaltekin, burakkuunsal, otstudio1, mg24story, cubukadam.anlatiyor, edfootball.official, psikologbilalkusoglu, aylin__gezdir, kocaelihalkgazetesi
+
+## 2026-12-13 akşam
+mydea.com.tr, av.onuradiyaman, genctg, seraptinazlar, orduanahaber, hikayeperde, tongucbetul, daha17oyun, galericiortak, espritisyen

@@ -38,7 +38,7 @@ Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kart
 - 9/10 avnecmisefavural https://www.instagram.com/p/Dgp5ACixqep/ + yorum mesajı
 - 10/10 av_esatozel https://www.instagram.com/p/Dgmi7tbsGnb/ + yorum mesajı
 
-## 2026-12-08 akşam
+## 2026-12-08 akşam (geri alındı)
 Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kartı olarak gösteriyor ("N/10" yazısı görünmeyebilir). Bulurken kartın üstündeki hesap adına ve hemen ardından gelen yorum balonuna bak.
 - 1/10 b.arslann81 https://www.instagram.com/p/DgnWGiCsqMz/ + yorum mesajı
 - 2/10 cenkercaltekin https://www.instagram.com/p/DgneJBwo5ua/ + yorum mesajı
@@ -50,3 +50,16 @@ Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kart
 - 8/10 psikologbilalkusoglu https://www.instagram.com/p/Dgp27bniPrM/ + yorum mesajı
 - 9/10 aylin__gezdir https://www.instagram.com/p/DgpykZ1RzF7/ + yorum mesajı
 - 10/10 kocaelihalkgazetesi https://www.instagram.com/p/DgpfwaZCusB/ + yorum mesajı
+
+## 2026-12-13 akşam
+Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kartı olarak gösteriyor ("N/10" yazısı görünmeyebilir). Bulurken kartın üstündeki hesap adına ve hemen ardından gelen yorum balonuna bak.
+- 1/10 mydea.com.tr https://www.instagram.com/p/Dg2CmInI_vx/ + yorum mesajı
+- 2/10 av.onuradiyaman https://www.instagram.com/p/Dgz9CRON334/ + yorum mesajı
+- 3/10 genctg https://www.instagram.com/p/Dg18U66g-JB/ + yorum mesajı
+- 4/10 seraptinazlar https://www.instagram.com/p/Dg2rbBRz2x8/ + yorum mesajı
+- 5/10 orduanahaber https://www.instagram.com/p/Dg2pbTYoEiq/ + yorum mesajı
+- 6/10 hikayeperde https://www.instagram.com/p/Dg4_hn-I8Hf/ + yorum mesajı
+- 7/10 tongucbetul https://www.instagram.com/p/Dg0So5Ht5cc/ + yorum mesajı
+- 8/10 daha17oyun https://www.instagram.com/p/Dg0HTHLRi_V/ + yorum mesajı
+- 9/10 galericiortak https://www.instagram.com/p/Dg173t5MCgQ/ + yorum mesajı
+- 10/10 espritisyen https://www.instagram.com/p/Dg0WGe3xee3/ + yorum mesajı
