@@ -17,3 +17,6 @@ b.arslann81, cenkercaltekin, burakkuunsal, otstudio1, mg24story, cubukadam.anlat
 
 ## 2026-12-13 akşam
 mydea.com.tr, av.onuradiyaman, genctg, seraptinazlar, orduanahaber, hikayeperde, tongucbetul, daha17oyun, galericiortak, espritisyen
+
+## 2026-12-14 sabah
+yenibirdefne, hirtsimulator, levkalade, ayse_halil_celil, gurbethabertr, ruhanfurkanornek, selamiince.apexgayrimenkul, gayrimenkul_gundemi, onuralpemlak, polis360polis

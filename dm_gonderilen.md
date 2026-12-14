@@ -51,7 +51,7 @@ Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kart
 - 9/10 aylin__gezdir https://www.instagram.com/p/DgpykZ1RzF7/ + yorum mesajı
 - 10/10 kocaelihalkgazetesi https://www.instagram.com/p/DgpfwaZCusB/ + yorum mesajı
 
-## 2026-12-13 akşam
+## 2026-12-13 akşam (geri alındı)
 Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kartı olarak gösteriyor ("N/10" yazısı görünmeyebilir). Bulurken kartın üstündeki hesap adına ve hemen ardından gelen yorum balonuna bak.
 - 1/10 mydea.com.tr https://www.instagram.com/p/Dg2CmInI_vx/ + yorum mesajı
 - 2/10 av.onuradiyaman https://www.instagram.com/p/Dgz9CRON334/ + yorum mesajı
@@ -63,3 +63,16 @@ Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kart
 - 8/10 daha17oyun https://www.instagram.com/p/Dg0HTHLRi_V/ + yorum mesajı
 - 9/10 galericiortak https://www.instagram.com/p/Dg173t5MCgQ/ + yorum mesajı
 - 10/10 espritisyen https://www.instagram.com/p/Dg0WGe3xee3/ + yorum mesajı
+
+## 2026-12-14 sabah
+Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kartı olarak gösteriyor ("N/10" yazısı görünmeyebilir). Bulurken kartın üstündeki hesap adına ve hemen ardından gelen yorum balonuna bak.
+- 1/10 yenibirdefne https://www.instagram.com/p/Dg2hCtkNu31/ + yorum mesajı
+- 2/10 hirtsimulator https://www.instagram.com/p/Dg5d1oKIPw3/ + yorum mesajı
+- 3/10 levkalade https://www.instagram.com/p/Dg5dsTikRL7/ + yorum mesajı
+- 4/10 ayse_halil_celil https://www.instagram.com/p/Dg5Jz6QIVHR/ + yorum mesajı
+- 5/10 gurbethabertr https://www.instagram.com/p/Dg3NdgvhBxE/ + yorum mesajı
+- 6/10 ruhanfurkanornek https://www.instagram.com/p/Dg25MUNyxqn/ + yorum mesajı
+- 7/10 selamiince.apexgayrimenkul https://www.instagram.com/p/Dg5Wfz9xpWu/ + yorum mesajı
+- 8/10 gayrimenkul_gundemi https://www.instagram.com/p/Dgy4rpXDraD/ + yorum mesajı
+- 9/10 onuralpemlak https://www.instagram.com/p/Dg5QsmmIIPd/ + yorum mesajı
+- 10/10 polis360polis https://www.instagram.com/p/Dg4KpfsCCR_/ + yorum mesajı
