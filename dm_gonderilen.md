@@ -64,7 +64,7 @@ Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kart
 - 9/10 galericiortak https://www.instagram.com/p/Dg173t5MCgQ/ + yorum mesajı
 - 10/10 espritisyen https://www.instagram.com/p/Dg0WGe3xee3/ + yorum mesajı
 
-## 2026-12-14 sabah
+## 2026-12-14 sabah (geri alındı)
 Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kartı olarak gösteriyor ("N/10" yazısı görünmeyebilir). Bulurken kartın üstündeki hesap adına ve hemen ardından gelen yorum balonuna bak.
 - 1/10 yenibirdefne https://www.instagram.com/p/Dg2hCtkNu31/ + yorum mesajı
 - 2/10 hirtsimulator https://www.instagram.com/p/Dg5d1oKIPw3/ + yorum mesajı
@@ -76,3 +76,16 @@ Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kart
 - 8/10 gayrimenkul_gundemi https://www.instagram.com/p/Dgy4rpXDraD/ + yorum mesajı
 - 9/10 onuralpemlak https://www.instagram.com/p/Dg5QsmmIIPd/ + yorum mesajı
 - 10/10 polis360polis https://www.instagram.com/p/Dg4KpfsCCR_/ + yorum mesajı
+
+## 2026-12-15 sabah
+Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kartı olarak gösteriyor ("N/10" yazısı görünmeyebilir). Bulurken kartın üstündeki hesap adına ve hemen ardından gelen yorum balonuna bak.
+- 1/10 solgfinans https://www.instagram.com/p/Dg3OZWqog1m/ + yorum mesajı
+- 2/10 esraa_simsekkk https://www.instagram.com/p/Dg5FqvPoUiJ/ + yorum mesajı
+- 3/10 ogzspytr https://www.instagram.com/p/Dg2CO1ONrCI/ + yorum mesajı
+- 4/10 dr.endustrimuhendisi https://www.instagram.com/p/Dg2p_4Xo5zj/ + yorum mesajı
+- 5/10 vuhuhahah.tv https://www.instagram.com/p/Dg3QK7bAjjQ/ + yorum mesajı
+- 6/10 efeamerikada https://www.instagram.com/p/Dg69VF6xZ3Z/ + yorum mesajı
+- 7/10 redditselhikayeler https://www.instagram.com/p/Dg14RdOgQR_/ + yorum mesajı
+- 8/10 sertachyay https://www.instagram.com/p/Dg63IciIKeB/ + yorum mesajı
+- 9/10 icramudurum https://www.instagram.com/p/Dg2NJ5ux0Dl/ + yorum mesajı
+- 10/10 muzaffernerse https://www.instagram.com/p/Dg5ZHhrIPM3/ + yorum mesajı

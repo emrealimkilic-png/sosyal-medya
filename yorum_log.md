@@ -20,3 +20,6 @@ mydea.com.tr, av.onuradiyaman, genctg, seraptinazlar, orduanahaber, hikayeperde,
 
 ## 2026-12-14 sabah
 yenibirdefne, hirtsimulator, levkalade, ayse_halil_celil, gurbethabertr, ruhanfurkanornek, selamiince.apexgayrimenkul, gayrimenkul_gundemi, onuralpemlak, polis360polis
+
+## 2026-12-15 sabah
+solgfinans, esraa_simsekkk, ogzspytr, dr.endustrimuhendisi, vuhuhahah.tv, efeamerikada, redditselhikayeler, sertachyay, icramudurum, muzaffernerse
