@@ -77,7 +77,7 @@ Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kart
 - 9/10 onuralpemlak https://www.instagram.com/p/Dg5QsmmIIPd/ + yorum mesajı
 - 10/10 polis360polis https://www.instagram.com/p/Dg4KpfsCCR_/ + yorum mesajı
 
-## 2026-12-15 sabah
+## 2026-12-15 sabah (geri alındı)
 Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kartı olarak gösteriyor ("N/10" yazısı görünmeyebilir). Bulurken kartın üstündeki hesap adına ve hemen ardından gelen yorum balonuna bak.
 - 1/10 solgfinans https://www.instagram.com/p/Dg3OZWqog1m/ + yorum mesajı
 - 2/10 esraa_simsekkk https://www.instagram.com/p/Dg5FqvPoUiJ/ + yorum mesajı
