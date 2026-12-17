@@ -89,3 +89,16 @@ Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kart
 - 8/10 sertachyay https://www.instagram.com/p/Dg63IciIKeB/ + yorum mesajı
 - 9/10 icramudurum https://www.instagram.com/p/Dg2NJ5ux0Dl/ + yorum mesajı
 - 10/10 muzaffernerse https://www.instagram.com/p/Dg5ZHhrIPM3/ + yorum mesajı
+
+## 2026-12-17 sabah
+Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kartı olarak gösteriyor ("N/10" yazısı görünmeyebilir). Bulurken kartın üstündeki hesap adına ve hemen ardından gelen yorum balonuna bak.
+- 1/10 adoremobilya https://www.instagram.com/p/Dg7KbAICrwq/ + yorum mesajı
+- 2/10 urfadogruhaberr https://www.instagram.com/p/DhA0aGkgOKw/ + yorum mesajı
+- 3/10 denizimercom https://www.instagram.com/p/Dg-gx11IY7C/ + yorum mesajı
+- 4/10 hak.rehberi https://www.instagram.com/p/Dg7KBHQoQLy/ + yorum mesajı
+- 5/10 kararsenindir.tr https://www.instagram.com/p/Dg7MMXWw1ZX/ + yorum mesajı
+- 6/10 burhankosar.gyo https://www.instagram.com/p/Dg-07TJo7PR/ + yorum mesajı
+- 7/10 ai.dizilendin https://www.instagram.com/p/Dg-V12mhLwK/ + yorum mesajı
+- 8/10 mihemett63 https://www.instagram.com/p/Dg-0pNNoAlK/ + yorum mesajı
+- 9/10 nurullah.eticaret https://www.instagram.com/p/Dg-aj1vRhYU/ + yorum mesajı
+- 10/10 busrosblog https://www.instagram.com/p/DhAA1BZN2I5/ + yorum mesajı

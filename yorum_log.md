@@ -23,3 +23,6 @@ yenibirdefne, hirtsimulator, levkalade, ayse_halil_celil, gurbethabertr, ruhanfu
 
 ## 2026-12-15 sabah
 solgfinans, esraa_simsekkk, ogzspytr, dr.endustrimuhendisi, vuhuhahah.tv, efeamerikada, redditselhikayeler, sertachyay, icramudurum, muzaffernerse
+
+## 2026-12-17 sabah
+adoremobilya, urfadogruhaberr, denizimercom, hak.rehberi, kararsenindir.tr, burhankosar.gyo, ai.dizilendin, mihemett63, nurullah.eticaret, busrosblog
