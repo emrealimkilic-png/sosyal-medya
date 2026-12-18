@@ -26,3 +26,6 @@ solgfinans, esraa_simsekkk, ogzspytr, dr.endustrimuhendisi, vuhuhahah.tv, efeame
 
 ## 2026-12-17 sabah
 adoremobilya, urfadogruhaberr, denizimercom, hak.rehberi, kararsenindir.tr, burhankosar.gyo, ai.dizilendin, mihemett63, nurullah.eticaret, busrosblog
+
+## 2026-12-19 sabah
+hayirlisibe_official, kekec.5, fabrikaayarlaritv, terzi_derya_ai, 2.sayfaofficial, bekironall, aksaraybelediyetv, ibrahimemmi42, bilalozcannofficial, mimozahukuk

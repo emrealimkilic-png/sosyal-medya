@@ -90,7 +90,7 @@ Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kart
 - 9/10 icramudurum https://www.instagram.com/p/Dg2NJ5ux0Dl/ + yorum mesajı
 - 10/10 muzaffernerse https://www.instagram.com/p/Dg5ZHhrIPM3/ + yorum mesajı
 
-## 2026-12-17 sabah
+## 2026-12-17 sabah (geri alındı)
 Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kartı olarak gösteriyor ("N/10" yazısı görünmeyebilir). Bulurken kartın üstündeki hesap adına ve hemen ardından gelen yorum balonuna bak.
 - 1/10 adoremobilya https://www.instagram.com/p/Dg7KbAICrwq/ + yorum mesajı
 - 2/10 urfadogruhaberr https://www.instagram.com/p/DhA0aGkgOKw/ + yorum mesajı
@@ -102,3 +102,16 @@ Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kart
 - 8/10 mihemett63 https://www.instagram.com/p/Dg-0pNNoAlK/ + yorum mesajı
 - 9/10 nurullah.eticaret https://www.instagram.com/p/Dg-aj1vRhYU/ + yorum mesajı
 - 10/10 busrosblog https://www.instagram.com/p/DhAA1BZN2I5/ + yorum mesajı
+
+## 2026-12-19 sabah
+Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kartı olarak gösteriyor ("N/10" yazısı görünmeyebilir). Bulurken kartın üstündeki hesap adına ve hemen ardından gelen yorum balonuna bak.
+- 1/10 hayirlisibe_official https://www.instagram.com/p/DhBmPkqIsbo/ + yorum mesajı
+- 2/10 kekec.5 https://www.instagram.com/p/DhGDHLHoS8Y/ + yorum mesajı
+- 3/10 fabrikaayarlaritv https://www.instagram.com/p/DhBKk5_Pkvg/ + yorum mesajı
+- 4/10 terzi_derya_ai https://www.instagram.com/p/DhA3t2nI1FB/ + yorum mesajı
+- 5/10 2.sayfaofficial https://www.instagram.com/p/DhEX4fax-LC/ + yorum mesajı
+- 6/10 bekironall https://www.instagram.com/p/DhDR6sTytaO/ + yorum mesajı
+- 7/10 aksaraybelediyetv https://www.instagram.com/p/DhCy5mvS-jc/ + yorum mesajı
+- 8/10 ibrahimemmi42 https://www.instagram.com/p/DhCrs4aqr9Y/ + yorum mesajı
+- 9/10 bilalozcannofficial https://www.instagram.com/p/DhDKlTIROol/ + yorum mesajı
+- 10/10 mimozahukuk https://www.instagram.com/p/DhD2bVWN4-V/ + yorum mesajı
