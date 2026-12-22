@@ -103,7 +103,7 @@ Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kart
 - 9/10 nurullah.eticaret https://www.instagram.com/p/Dg-aj1vRhYU/ + yorum mesajı
 - 10/10 busrosblog https://www.instagram.com/p/DhAA1BZN2I5/ + yorum mesajı
 
-## 2026-12-19 sabah
+## 2026-12-19 sabah (geri alındı)
 Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kartı olarak gösteriyor ("N/10" yazısı görünmeyebilir). Bulurken kartın üstündeki hesap adına ve hemen ardından gelen yorum balonuna bak.
 - 1/10 hayirlisibe_official https://www.instagram.com/p/DhBmPkqIsbo/ + yorum mesajı
 - 2/10 kekec.5 https://www.instagram.com/p/DhGDHLHoS8Y/ + yorum mesajı
@@ -115,3 +115,16 @@ Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kart
 - 8/10 ibrahimemmi42 https://www.instagram.com/p/DhCrs4aqr9Y/ + yorum mesajı
 - 9/10 bilalozcannofficial https://www.instagram.com/p/DhDKlTIROol/ + yorum mesajı
 - 10/10 mimozahukuk https://www.instagram.com/p/DhD2bVWN4-V/ + yorum mesajı
+
+## 2026-12-22 akşam
+Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kartı olarak gösteriyor ("N/10" yazısı görünmeyebilir). Bulurken kartın üstündeki hesap adına ve hemen ardından gelen yorum balonuna bak.
+- 1/10 saklihikayeleratolyesi https://www.instagram.com/p/DhNPQbMAji5/ + yorum mesajı
+- 2/10 kusurlustudio https://www.instagram.com/p/DhNjGwDudxv/ + yorum mesajı
+- 3/10 binyilliksifa https://www.instagram.com/p/DhLQ6fGxo9G/ + yorum mesajı
+- 4/10 haberibizdenn https://www.instagram.com/p/DhQEo_DIrtu/ + yorum mesajı
+- 5/10 akademigk https://www.instagram.com/p/DhNwbontkJC/ + yorum mesajı
+- 6/10 serayatik https://www.instagram.com/p/DhN0f9jt3wS/ + yorum mesajı
+- 7/10 yusuftekin.ai https://www.instagram.com/p/DhQbwxLqB1d/ + yorum mesajı
+- 8/10 sifirdan.hikayeler https://www.instagram.com/p/DhPufT1P7jC/ + yorum mesajı
+- 9/10 aniventooriginals https://www.instagram.com/p/DhQVFbMqVDt/ + yorum mesajı
+- 10/10 harbiyehukuk https://www.instagram.com/p/DhQR4VBpar3/ + yorum mesajı

@@ -29,3 +29,6 @@ adoremobilya, urfadogruhaberr, denizimercom, hak.rehberi, kararsenindir.tr, burh
 
 ## 2026-12-19 sabah
 hayirlisibe_official, kekec.5, fabrikaayarlaritv, terzi_derya_ai, 2.sayfaofficial, bekironall, aksaraybelediyetv, ibrahimemmi42, bilalozcannofficial, mimozahukuk
+
+## 2026-12-22 akşam
+saklihikayeleratolyesi, kusurlustudio, binyilliksifa, haberibizdenn, akademigk, serayatik, yusuftekin.ai, sifirdan.hikayeler, aniventooriginals, harbiyehukuk
