@@ -129,7 +129,7 @@ Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kart
 - 9/10 aniventooriginals https://www.instagram.com/p/DhQVFbMqVDt/ + yorum mesajı
 - 10/10 harbiyehukuk https://www.instagram.com/p/DhQR4VBpar3/ + yorum mesajı
 
-## 2026-12-23 sabah
+## 2026-12-23 sabah (geri alındı)
 Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kartı olarak gösteriyor ("N/10" yazısı görünmeyebilir). Bulurken kartın üstündeki hesap adına ve hemen ardından gelen yorum balonuna bak.
 - 1/10 rdvan.sah https://www.instagram.com/p/DhQxuZ_I3g2/ + yorum mesajı
 - 2/10 olaayinaslii https://www.instagram.com/p/DhQmW8xti1T/ + yorum mesajı
