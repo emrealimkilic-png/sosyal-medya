@@ -32,3 +32,6 @@ hayirlisibe_official, kekec.5, fabrikaayarlaritv, terzi_derya_ai, 2.sayfaofficia
 
 ## 2026-12-22 akşam
 saklihikayeleratolyesi, kusurlustudio, binyilliksifa, haberibizdenn, akademigk, serayatik, yusuftekin.ai, sifirdan.hikayeler, aniventooriginals, harbiyehukuk
+
+## 2026-12-23 sabah
+rdvan.sah, olaayinaslii, ceylanhukuk, ozeroztasbasi, seherozdeenn, eminenurkarsli, ilknur_ozhann, yastikalti.dizi, egstory589, ahmetulucay01

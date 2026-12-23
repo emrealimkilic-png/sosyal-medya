@@ -116,7 +116,7 @@ Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kart
 - 9/10 bilalozcannofficial https://www.instagram.com/p/DhDKlTIROol/ + yorum mesajı
 - 10/10 mimozahukuk https://www.instagram.com/p/DhD2bVWN4-V/ + yorum mesajı
 
-## 2026-12-22 akşam
+## 2026-12-22 akşam (geri alındı)
 Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kartı olarak gösteriyor ("N/10" yazısı görünmeyebilir). Bulurken kartın üstündeki hesap adına ve hemen ardından gelen yorum balonuna bak.
 - 1/10 saklihikayeleratolyesi https://www.instagram.com/p/DhNPQbMAji5/ + yorum mesajı
 - 2/10 kusurlustudio https://www.instagram.com/p/DhNjGwDudxv/ + yorum mesajı
@@ -128,3 +128,16 @@ Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kart
 - 8/10 sifirdan.hikayeler https://www.instagram.com/p/DhPufT1P7jC/ + yorum mesajı
 - 9/10 aniventooriginals https://www.instagram.com/p/DhQVFbMqVDt/ + yorum mesajı
 - 10/10 harbiyehukuk https://www.instagram.com/p/DhQR4VBpar3/ + yorum mesajı
+
+## 2026-12-23 sabah
+Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kartı olarak gösteriyor ("N/10" yazısı görünmeyebilir). Bulurken kartın üstündeki hesap adına ve hemen ardından gelen yorum balonuna bak.
+- 1/10 rdvan.sah https://www.instagram.com/p/DhQxuZ_I3g2/ + yorum mesajı
+- 2/10 olaayinaslii https://www.instagram.com/p/DhQmW8xti1T/ + yorum mesajı
+- 3/10 ceylanhukuk https://www.instagram.com/p/DhKQ1J5NNj_/ + yorum mesajı
+- 4/10 ozeroztasbasi https://www.instagram.com/p/DhLSb1coann/ + yorum mesajı
+- 5/10 seherozdeenn https://www.instagram.com/p/DhQsIdJOsMV/ + yorum mesajı
+- 6/10 eminenurkarsli https://www.instagram.com/p/DhQxE3zxW9D/ + yorum mesajı
+- 7/10 ilknur_ozhann https://www.instagram.com/p/DhPQJ56Thhw/ + yorum mesajı
+- 8/10 yastikalti.dizi https://www.instagram.com/p/DhNNQVGoIS7/ + yorum mesajı
+- 9/10 egstory589 https://www.instagram.com/p/DhQXFZjN69B/ + yorum mesajı
+- 10/10 ahmetulucay01 https://www.instagram.com/p/DhNS47jsFmS/ + yorum mesajı
