@@ -141,3 +141,16 @@ Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kart
 - 8/10 yastikalti.dizi https://www.instagram.com/p/DhNNQVGoIS7/ + yorum mesajı
 - 9/10 egstory589 https://www.instagram.com/p/DhQXFZjN69B/ + yorum mesajı
 - 10/10 ahmetulucay01 https://www.instagram.com/p/DhNS47jsFmS/ + yorum mesajı
+
+## 2026-12-24 sabah
+Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kartı olarak gösteriyor ("N/10" yazısı görünmeyebilir). Bulurken kartın üstündeki hesap adına ve hemen ardından gelen yorum balonuna bak.
+- 1/10 1sevincgiller https://www.instagram.com/p/DhQ3BXMiE9c/ + yorum mesajı
+- 2/10 asayisberkemal34_ https://www.instagram.com/p/DhS0f89oGbi/ + yorum mesajı
+- 3/10 2012deuyandim https://www.instagram.com/p/DhS9DeeAc50/ + yorum mesajı
+- 4/10 emlak365com https://www.instagram.com/p/DhNnHm4OX8e/ + yorum mesajı
+- 5/10 remax_hakanguclu https://www.instagram.com/p/DhPd8h0geqx/ + yorum mesajı
+- 6/10 millaweddingankara https://www.instagram.com/p/DhQwmtpBiyo/ + yorum mesajı
+- 7/10 burcugocmen3 https://www.instagram.com/p/DhN-Ha9oXdA/ + yorum mesajı
+- 8/10 firtikoloji https://www.instagram.com/p/DhRHz5xosLN/ + yorum mesajı
+- 9/10 kalbecizilen https://www.instagram.com/p/DhR2Ng8ImqN/ + yorum mesajı
+- 10/10 av.gurcu https://www.instagram.com/p/DhQhBQYhfnM/ + yorum mesajı
