@@ -38,3 +38,6 @@ rdvan.sah, olaayinaslii, ceylanhukuk, ozeroztasbasi, seherozdeenn, eminenurkarsl
 
 ## 2026-12-24 sabah
 1sevincgiller, asayisberkemal34_, 2012deuyandim, emlak365com, remax_hakanguclu, millaweddingankara, burcugocmen3, firtikoloji, kalbecizilen, av.gurcu
+
+## 2026-12-24 akşam
+hepiihour, nesrinneslihan, genctg, sizdenbirhikaye, kaynanamdizi, rukiye.ildiran.sagiroglu, davefindsout.tr, kiracihaklari, abdullahsuzkesenn, bilirhukuk

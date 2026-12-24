@@ -154,3 +154,6 @@ Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kart
 - 8/10 firtikoloji https://www.instagram.com/p/DhRHz5xosLN/ + yorum mesajı
 - 9/10 kalbecizilen https://www.instagram.com/p/DhR2Ng8ImqN/ + yorum mesajı
 - 10/10 av.gurcu https://www.instagram.com/p/DhQhBQYhfnM/ + yorum mesajı
+
+## 2026-12-24 akşam (DM gönderilmedi)
+Not: Tarayıcıda Instagram oturumu hukukiegitimcom hesabında açıktı; av.emrealimkilic hesabı ve emrealimkilic sohbeti erişilebilir değildi. Bu turda DM gönderilmedi, 2026-12-24 sabah turunun DM'leri de geri alınamadı (sonraki turda tekrar denenmeli).
