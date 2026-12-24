@@ -142,7 +142,7 @@ Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kart
 - 9/10 egstory589 https://www.instagram.com/p/DhQXFZjN69B/ + yorum mesajı
 - 10/10 ahmetulucay01 https://www.instagram.com/p/DhNS47jsFmS/ + yorum mesajı
 
-## 2026-12-24 sabah
+## 2026-12-24 sabah (geri alındı)
 Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kartı olarak gösteriyor ("N/10" yazısı görünmeyebilir). Bulurken kartın üstündeki hesap adına ve hemen ardından gelen yorum balonuna bak.
 - 1/10 1sevincgiller https://www.instagram.com/p/DhQ3BXMiE9c/ + yorum mesajı
 - 2/10 asayisberkemal34_ https://www.instagram.com/p/DhS0f89oGbi/ + yorum mesajı
@@ -156,7 +156,7 @@ Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kart
 - 10/10 av.gurcu https://www.instagram.com/p/DhQhBQYhfnM/ + yorum mesajı
 
 ## 2026-12-24 akşam
-Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kartı olarak gösteriyor ("N/10" yazısı görünmeyebilir). Bulurken kartın üstündeki hesap adına ve hemen ardından gelen yorum balonuna bak. (Emre Bey'in canlı talebiyle tur bittikten sonra gönderildi; 2026-12-24 sabah DM'leri bu turda geri alınmadı.)
+Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kartı olarak gösteriyor ("N/10" yazısı görünmeyebilir). Bulurken kartın üstündeki hesap adına ve hemen ardından gelen yorum balonuna bak. (Emre Bey'in canlı talebiyle tur bittikten sonra gönderildi; 2026-12-24 sabah DM'leri ardından geri alındı.)
 - 1/10 hepiihour https://www.instagram.com/p/DhTBeq8A3NJ/ + yorum mesajı
 - 2/10 genctg https://www.instagram.com/p/DhQEqgoAEMZ/ + yorum mesajı
 - 3/10 kaynanamdizi https://www.instagram.com/p/DhU9DcFoQRC/ + yorum mesajı
