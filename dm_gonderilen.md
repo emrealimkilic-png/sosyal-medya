@@ -155,5 +155,15 @@ Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kart
 - 9/10 kalbecizilen https://www.instagram.com/p/DhR2Ng8ImqN/ + yorum mesajı
 - 10/10 av.gurcu https://www.instagram.com/p/DhQhBQYhfnM/ + yorum mesajı
 
-## 2026-12-24 akşam (DM gönderilmedi)
-Not: Tarayıcıda Instagram oturumu hukukiegitimcom hesabında açıktı; av.emrealimkilic hesabı ve emrealimkilic sohbeti erişilebilir değildi. Bu turda DM gönderilmedi, 2026-12-24 sabah turunun DM'leri de geri alınamadı (sonraki turda tekrar denenmeli).
+## 2026-12-24 akşam
+Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kartı olarak gösteriyor ("N/10" yazısı görünmeyebilir). Bulurken kartın üstündeki hesap adına ve hemen ardından gelen yorum balonuna bak. (Emre Bey'in canlı talebiyle tur bittikten sonra gönderildi; 2026-12-24 sabah DM'leri bu turda geri alınmadı.)
+- 1/10 hepiihour https://www.instagram.com/p/DhTBeq8A3NJ/ + yorum mesajı
+- 2/10 genctg https://www.instagram.com/p/DhQEqgoAEMZ/ + yorum mesajı
+- 3/10 kaynanamdizi https://www.instagram.com/p/DhU9DcFoQRC/ + yorum mesajı
+- 4/10 sizdenbirhikaye https://www.instagram.com/p/DhTIrBTznAF/ + yorum mesajı
+- 5/10 rukiye.ildiran.sagiroglu https://www.instagram.com/p/DhQQhNoyXbO/ + yorum mesajı
+- 6/10 nesrinneslihan https://www.instagram.com/p/DhNubHjuzyM/ + yorum mesajı
+- 7/10 davefindsout.tr https://www.instagram.com/p/DhQFCEwC9jC/ + yorum mesajı
+- 8/10 kiracihaklari https://www.instagram.com/p/DhQkr3JyjEr/ + yorum mesajı
+- 9/10 abdullahsuzkesenn https://www.instagram.com/p/DhQjYMVxKXq/ + yorum mesajı
+- 10/10 bilirhukuk https://www.instagram.com/p/DhN-rEkIzjR/ + yorum mesajı
