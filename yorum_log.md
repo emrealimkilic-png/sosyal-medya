@@ -41,3 +41,6 @@ rdvan.sah, olaayinaslii, ceylanhukuk, ozeroztasbasi, seherozdeenn, eminenurkarsl
 
 ## 2026-12-24 akşam
 hepiihour, nesrinneslihan, genctg, sizdenbirhikaye, kaynanamdizi, rukiye.ildiran.sagiroglu, davefindsout.tr, kiracihaklari, abdullahsuzkesenn, bilirhukuk
+
+## 2026-12-25 sabah
+turgayyazlai, gundogdu__burak, unalturann, hikayevardiyasi, theturkishfamily, alpertayfunsonmez, 61selogundem, kubragkdemir, grandparkgaziantep, av.busrakiraz

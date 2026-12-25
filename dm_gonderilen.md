@@ -155,7 +155,7 @@ Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kart
 - 9/10 kalbecizilen https://www.instagram.com/p/DhR2Ng8ImqN/ + yorum mesajı
 - 10/10 av.gurcu https://www.instagram.com/p/DhQhBQYhfnM/ + yorum mesajı
 
-## 2026-12-24 akşam
+## 2026-12-24 akşam (geri alındı)
 Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kartı olarak gösteriyor ("N/10" yazısı görünmeyebilir). Bulurken kartın üstündeki hesap adına ve hemen ardından gelen yorum balonuna bak. (Emre Bey'in canlı talebiyle tur bittikten sonra gönderildi; 2026-12-24 sabah DM'leri ardından geri alındı.)
 - 1/10 hepiihour https://www.instagram.com/p/DhTBeq8A3NJ/ + yorum mesajı
 - 2/10 genctg https://www.instagram.com/p/DhQEqgoAEMZ/ + yorum mesajı
@@ -167,3 +167,16 @@ Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kart
 - 8/10 kiracihaklari https://www.instagram.com/p/DhQkr3JyjEr/ + yorum mesajı
 - 9/10 abdullahsuzkesenn https://www.instagram.com/p/DhQjYMVxKXq/ + yorum mesajı
 - 10/10 bilirhukuk https://www.instagram.com/p/DhN-rEkIzjR/ + yorum mesajı
+
+## 2026-12-25 sabah
+Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kartı olarak gösteriyor ("N/10" yazısı görünmeyebilir). Bulurken kartın üstündeki hesap adına ve hemen ardından gelen yorum balonuna bak.
+- 1/10 turgayyazlai https://www.instagram.com/p/DhU_27MoUnb/ + yorum mesajı
+- 2/10 gundogdu__burak https://www.instagram.com/p/DhSYTB0gfsu/ + yorum mesajı
+- 3/10 unalturann https://www.instagram.com/p/DhVR1nmC4_e/ + yorum mesajı
+- 4/10 hikayevardiyasi https://www.instagram.com/p/DhVeST-hIKh/ + yorum mesajı
+- 5/10 theturkishfamily https://www.instagram.com/p/DhTHK7GCEPf/ + yorum mesajı
+- 6/10 alpertayfunsonmez https://www.instagram.com/p/DhTFUPcteYW/ + yorum mesajı
+- 7/10 61selogundem https://www.instagram.com/p/DhU4nbgM7v-/ + yorum mesajı
+- 8/10 kubragkdemir https://www.instagram.com/p/DhS-8UdI8XS/ + yorum mesajı
+- 9/10 grandparkgaziantep https://www.instagram.com/p/DhU100Cobi6/ + yorum mesajı
+- 10/10 av.busrakiraz https://www.instagram.com/p/DhS7qmIv88M/ + yorum mesajı
