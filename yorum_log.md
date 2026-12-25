@@ -44,3 +44,6 @@ hepiihour, nesrinneslihan, genctg, sizdenbirhikaye, kaynanamdizi, rukiye.ildiran
 
 ## 2026-12-25 sabah
 turgayyazlai, gundogdu__burak, unalturann, hikayevardiyasi, theturkishfamily, alpertayfunsonmez, 61selogundem, kubragkdemir, grandparkgaziantep, av.busrakiraz
+
+## 2026-12-25 akşam
+stajyerherodot, nekoydunbeusta, grt_tv_fm, life0ftiny, hayathikayeleri57, aramizda.birhikaye, kocaelhukuk, hukukturk, sedaizmir4, mesutatilmis

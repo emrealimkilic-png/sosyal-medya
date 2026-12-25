@@ -168,7 +168,7 @@ Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kart
 - 9/10 abdullahsuzkesenn https://www.instagram.com/p/DhQjYMVxKXq/ + yorum mesajı
 - 10/10 bilirhukuk https://www.instagram.com/p/DhN-rEkIzjR/ + yorum mesajı
 
-## 2026-12-25 sabah
+## 2026-12-25 sabah (geri alındı)
 Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kartı olarak gösteriyor ("N/10" yazısı görünmeyebilir). Bulurken kartın üstündeki hesap adına ve hemen ardından gelen yorum balonuna bak.
 - 1/10 turgayyazlai https://www.instagram.com/p/DhU_27MoUnb/ + yorum mesajı
 - 2/10 gundogdu__burak https://www.instagram.com/p/DhSYTB0gfsu/ + yorum mesajı
@@ -180,3 +180,12 @@ Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kart
 - 8/10 kubragkdemir https://www.instagram.com/p/DhS-8UdI8XS/ + yorum mesajı
 - 9/10 grandparkgaziantep https://www.instagram.com/p/DhU100Cobi6/ + yorum mesajı
 - 10/10 av.busrakiraz https://www.instagram.com/p/DhS7qmIv88M/ + yorum mesajı
+
+## 2026-12-25 akşam
+Not: Instagram link mesajlarını çoğunlukla yalnızca gönderi önizleme kartı olarak gösteriyor ("N/10" yazısı görünmeyebilir). Bulurken kartın üstündeki hesap adına ve hemen ardından gelen yorum balonuna bak. Gönderim sırasında bilgisayar bağlantısı koptu: 1-3 kesin gönderildi; 4-6 gönderilmiş olabilir (doğrulanamadı, sonraki turda sohbette varsa geri al); 7-10 gönderilmedi.
+- 1/10 stajyerherodot https://www.instagram.com/p/DhSCc6gheh-/ + yorum mesajı
+- 2/10 nekoydunbeusta https://www.instagram.com/p/DhQq3T6jDko/ + yorum mesajı
+- 3/10 grt_tv_fm https://www.instagram.com/p/DhXkrhszgSO/ + yorum mesajı
+- 4/10 life0ftiny https://www.instagram.com/p/DhWuQoPJAne/ + yorum mesajı (doğrulanamadı)
+- 5/10 hayathikayeleri57 https://www.instagram.com/p/DhVk1mLtPDl/ + yorum mesajı (doğrulanamadı)
+- 6/10 aramizda.birhikaye https://www.instagram.com/p/DhXMTs0v7Qn/ + yorum mesajı (doğrulanamadı)
